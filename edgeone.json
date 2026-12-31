@@ -1,6 +1,6 @@
 {
-  "outputDirectory": "dist",
-  "buildCommand": "npm run build",
-  "installCommand": "npm install",
-  "nodeVersion": "20"
+  "buildCommand": "pnpm run build",
+  "installCommand": "pnpm install",
+  "outputDirectory": "./dist",
+  "nodeVersion": "22.11.0"
 }

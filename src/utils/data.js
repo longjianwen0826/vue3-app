@@ -1,0 +1,63 @@
+const allInfo = [
+    {value: 1, color: 'red', zodiac: '马'},
+    {value: 2, color: 'red', zodiac: '蛇'},
+    {value: 3, color: 'blue', zodiac: '龙'},
+    {value: 4, color: 'blue', zodiac: '兔'},
+    {value: 5, color: 'green', zodiac: '虎'},
+    {value: 6, color: 'green', zodiac: '牛'},
+    {value: 7, color: 'red', zodiac: '鼠'},
+    {value: 8, color: 'red', zodiac: '猪'},
+    {value: 9, color: 'blue', zodiac: '狗'},
+    {value: 10, color: 'blue', zodiac: '鸡'},
+    {value: 11, color: 'green', zodiac: '猴'},
+    {value: 12, color: 'red', zodiac: '羊'},
+    
+    {value: 13, color: 'red', zodiac: '马'},
+    {value: 14, color: 'blue', zodiac: '蛇'},
+    {value: 15, color: 'blue', zodiac: '龙'},
+    {value: 16, color: 'green', zodiac: '兔'},
+    {value: 17, color: 'green', zodiac: '虎'},
+    {value: 18, color: 'red', zodiac: '牛'},
+    {value: 19, color: 'red', zodiac: '鼠'},
+    {value: 20, color: 'blue', zodiac: '猪'},
+    {value: 21, color: 'green', zodiac: '狗'},
+    {value: 22, color: 'green', zodiac: '鸡'},
+    {value: 23, color: 'red', zodiac: '猴'},
+    {value: 24, color: 'red', zodiac: '羊'},
+    
+    {value: 25, color: 'blue', zodiac: '马'},
+    {value: 26, color: 'blue', zodiac: '蛇'},
+    {value: 27, color: 'green', zodiac: '龙'},
+    {value: 28, color: 'green', zodiac: '兔'},
+    {value: 29, color: 'red', zodiac: '虎'},
+    {value: 30, color: 'red', zodiac: '牛'},
+    {value: 31, color: 'blue', zodiac: '鼠'},
+    {value: 32, color: 'green', zodiac: '猪'},
+    {value: 33, color: 'green', zodiac: '狗'},
+    {value: 34, color: 'red', zodiac: '鸡'},
+    {value: 35, color: 'red', zodiac: '猴'},
+    {value: 36, color: 'blue', zodiac: '羊'},
+    
+    {value: 37, color: 'blue', zodiac: '马'},
+    {value: 38, color: 'green', zodiac: '蛇'},
+    {value: 39, color: 'green', zodiac: '龙'},
+    {value: 40, color: 'red', zodiac: '兔'},
+    {value: 41, color: 'blue', zodiac: '虎'},
+    {value: 42, color: 'blue', zodiac: '牛'},
+    {value: 43, color: 'green', zodiac: '鼠'},
+    {value: 44, color: 'green', zodiac: '猪'},
+    {value: 45, color: 'red', zodiac: '狗'},
+    {value: 46, color: 'red', zodiac: '鸡'},
+    {value: 47, color: 'blue', zodiac: '猴'},
+    {value: 48, color: 'blue', zodiac: '羊'},
+    
+    {value: 49, color: 'green', zodiac: '马'},
+]
+
+const colorKeys =  {
+    blue: '蓝',
+    red: '红',
+    green: '绿',
+}
+
+export { allInfo, colorKeys }
